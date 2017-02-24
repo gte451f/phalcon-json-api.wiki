@@ -5,7 +5,7 @@ The minimum requirements are a few defined services and supporting classes.
 The service definitions are stock Phalcon services:
 
 A defined Security Service a blank example is loaded here:
-```
+```php
 // load a security service applied to select controllers
 $di->setShared('securityService', function () use ($config) {
     return new \PhalconRest\Libraries\Security\SecurityService();
@@ -13,7 +13,7 @@ $di->setShared('securityService', function () use ($config) {
 ```
 
 A defined auth service, which itself require some authentication class and a user profile object.
-```
+```php
 $di->setShared('auth', function ($type = 'Employee') use ($config) {
     $adapter = new \PhalconRest\Libraries\Authentication\Local();
     $profile = new \PhalconRest\Libraries\Authentication\UserProfile();
