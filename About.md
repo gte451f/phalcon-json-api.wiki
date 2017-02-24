@@ -1,1 +1,0 @@
-What is the purporse of this project?
