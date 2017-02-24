@@ -1,4 +1,4 @@
-This application makes use of the API's built in security model to block access to end points.  The example in this project is very basic and only meant to demonstrate how to connect together the basic requirements for working with the built in API Package classes.
+This application makes use of the API's built in security model to block access to end points.  The example in this project is very basic and only meant to demonstrate how to connect together the basic requirements for working with the built in API Package classes.  A more complete example of the Phalcon JSON API security system can be found in the [Smores Project](https://github.com/gte451f/smores-api).
 
 The minimum requirements are a few defined services and supporting classes.
 
