@@ -18,15 +18,15 @@ php_1 | *** Running /etc/rc.local...
 You'll know it's working when you can access the api at it's exposed port: http://localhost:8080/
 ```
 {
-"meta": {
-"stopwatch": {
-"total_run_time": "3.47 ms",
-"laps": {
-"Booting App": "0.38 ms",
-"Loading Routes": "0.83 ms",
-"Processing Request": "2.25 ms"
-}
-}
-}
+  "meta": {
+    "stopwatch": {
+      "total_run_time": "3.47 ms",
+      "laps": {
+        "Booting App": "0.38 ms",
+        "Loading Routes": "0.83 ms",
+        "Processing Request": "2.25 ms"
+      }
+    }
+  }
 }
 ```
