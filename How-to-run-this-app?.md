@@ -16,7 +16,7 @@ php_1 | *** Running /etc/rc.local...
 ```
 
 You'll know it's working when you can access the api at it's exposed port: http://localhost:8080/
-```
+```json
 {
   "meta": {
     "stopwatch": {
